@@ -1,0 +1,4 @@
+interface:
+  display_name: "multi-service-governance"
+  short_description: "帮你管理同一个项目下多个服务的迭代推进、关联关系和结果沉淀"
+  default_prompt: "Use $multi-service-governance to standardize this multi-service project's governance file, iteration folders, and durable writeback rules."

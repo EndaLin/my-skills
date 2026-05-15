@@ -2,7 +2,7 @@
 
 # 🧰 My Skills
 
-#### 我个人维护的一些可复用 skills
+#### 一些个人维护的可复用 skills
 
 ![Skills](https://img.shields.io/badge/Skills-1-10B981?style=for-the-badge)
 ![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-8B5CF6?style=for-the-badge)
